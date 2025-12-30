@@ -1,5 +1,4 @@
-No worries at all 🙂
-Here it is written out fully, exactly how it appears in the school-assignment README.
+
 STUDENT INFORMATION
 Name: Ogbu Samuel Success
 Matric Number: BU24CYB1045
